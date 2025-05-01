@@ -6,22 +6,22 @@ It is a simple ToDo Notes Application that help track your todos and notes. You 
 
 ## App Screens
 - Dark Home Screen
-![Home Page Dark](Screens/image.png)
+![Home Page Dark](https://github.com/user-attachments/assets/2f731acf-39e5-4b76-aa18-a22b16f3c6ba)
 
 - Light Home Screen
-![Home Page Light](Screens/image-1.png)
+![Home Page Light](https://github.com/user-attachments/assets/d84369c9-2dee-4222-b47f-06a8e111d1fe)
 
 - Login/Signup page
-![Login/Signup](Screens/image-2.png)
+![Signin Page](https://github.com/user-attachments/assets/de7f00c4-df11-43ba-845c-7aa673c9fc34)
 
 - Logged in user home page
-![LoggedIn Home](Screens/image-3.png)
+![Logged Home](https://github.com/user-attachments/assets/bf8f9ee7-4718-4bb0-918e-fd00a639f9df)
 
 - Add Note Page
-![Add Note](Screens/image-4.png)
+![Add Note](https://github.com/user-attachments/assets/ce92feff-b6fe-4755-9426-f6e55046868e)
 
 - Edit Note Popup
-![Edit Note](Screens/image-5.png)
+![Edit Note](https://github.com/user-attachments/assets/84886258-f6d5-49d5-9263-f4c32c0133ba)
 
 ## Technologies Used
 

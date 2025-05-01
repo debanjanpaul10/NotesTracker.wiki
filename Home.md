@@ -21,7 +21,7 @@ It is a simple ToDo Notes Application that help track your todos and notes. You 
 - Edit Note Popup
 ![Edit Note](https://github.com/user-attachments/assets/84886258-f6d5-49d5-9263-f4c32c0133ba)
 
-## Technologies Used
+# Technologies Used
 
 | Name       | Version |
 | ---------- | ------- |
@@ -29,13 +29,13 @@ It is a simple ToDo Notes Application that help track your todos and notes. You 
 | Angular    | 18      |
 | SQL Server | 2022    |
 
-## Design Decisions
+# Design Decisions
 - The application uses .NET 9 for the backend application. Using .NET is better since it comes out of the box with features like authentication support, custom error handling middlewares and strong framework for database connections and query selections.
 - As for the UI, Angular 18 has been used since it is a full-fledged web UI developing framework with full support for Routing, MVC handling, Authentication and Token support along with robust state management.
 - The Database used is SQL Server as it is the easiest to use and deploy with complete transparency on the loads and full security on the data. This technology is also compatible with most of the backend frameworks available on the market.
 - The main feature is the authentication which is handled by Auth0 framework for user registration and token generation. Each user will be unique with no overlappings and each note will be associated to each user. Auth0 also handles malicious request and social media connections to register.
 
-## Application Workflow
+# Application Workflow
 - The user comes to the landing page where user will be asked to login/signup. This feature will be handled via Auth0 authentication.
 - Once authorized, the user will be able to create new notes that will be saved to database for the user's mentioned user name.
 - Each user will only see their own created note as each note is associated to each user name. Deletion and editing of the notes will also be possible only for the note's authors.

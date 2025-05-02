@@ -28,6 +28,7 @@ It is a simple ToDo Notes Application that help track your todos and notes. You 
 | .NET       | 9       |
 | Angular    | 18      |
 | SQL Server | 2022    |
+| Electron   | 36+     |
 
 # Design Decisions
 - The application uses .NET 9 for the backend application. Using .NET is better since it comes out of the box with features like authentication support, custom error handling middlewares and strong framework for database connections and query selections.

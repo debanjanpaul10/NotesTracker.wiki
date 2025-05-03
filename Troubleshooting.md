@@ -9,8 +9,6 @@
    **at Microsoft.Extensions.Configuration.AzureAppConfiguration.AzureAppConfigurationProvider.<LoadAsync>d__30.MoveNext()**
    **at Microsoft.Extensions.Configuration.AzureAppConfiguration.AzureAppConfigurationProvider.Load()**
    **at Microsoft.Extensions.Configuration.ConfigurationRoot..ctor(IList`1 providers)**
-   **at Microsoft.Extensions.Configuration.ConfigurationBuilder.Build()**
-   **at Program.<>c__DisplayClass0_0.<<Main>$>b__0(HostBuilderContext hostingContext, IConfigurationBuilder conf)**
 
   - This commonly happens when your local app does not have the required access for Azure App Config.
   - In case of environments, always setup a User Assigned Managed Identity Credential. Once done, get the Client Id and store in the application.

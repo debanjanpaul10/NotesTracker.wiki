@@ -17,3 +17,6 @@
   - After this give your user principal two roles:
     - Azure App Config Data Reader
     - Azure App Config Owner
+
+- Get Authentication Tokens:
+![image](https://github.com/user-attachments/assets/6ff41689-017e-43be-b954-0ba7ce2fc7a4)

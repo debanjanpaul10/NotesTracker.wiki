@@ -21,4 +21,6 @@
     - Azure App Config Data Reader
     - Azure App Config Owner
 
+_NOTE: If this still not works, try doing an `az login` in the command line_
+
 

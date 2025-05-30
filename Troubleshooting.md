@@ -23,4 +23,7 @@
 
 _NOTE: If this still not works, try doing an `az login` in the command line_
 
+# IMPORTANT THINGS:
+- To add the deployment for db, add a new service principal by:
+`az ad sp create-for-rbac --name NotesTrackerDBDeploy --role contributor --scopes /subscriptions/daac3f51-8e8a-45fb-a7e9-dccc009e131b/resourceGroups/rg-notes-tracker --sdk-auth`
 
